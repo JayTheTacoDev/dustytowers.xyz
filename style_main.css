@@ -1,0 +1,45 @@
+ul.navbar {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #333333;
+}
+
+ul li.navbar {
+    float: left;
+    border-right: 1px solid #bbbbbb;
+}
+
+ul li a.navbar {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+ul li a.navbar:hover {
+    background-color: #111111;
+}
+
+body {
+    margin: 0;
+}
+
+.supsoc {
+    text-align:center;
+}
+
+footer {
+    position: relative;
+    margin: 0;
+    padding-top: 1px;
+    padding-bottom: 1px;
+    width: 100%;
+    background-color: #1f1f1f;
+    color: white;
+}
