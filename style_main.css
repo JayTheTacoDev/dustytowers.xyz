@@ -1,3 +1,7 @@
+:root{
+    interpolate-size: allow-keywords;
+}
+
 ul.navbar {
     position: sticky;
     top: 0;
@@ -67,6 +71,19 @@ hr {
     background-color: rgb(105, 94, 94);
     border-color: rgb(105, 94, 94);
     border-width: 5;
+}
+
+details::details-content{
+    block-size: 0;
+    transition:
+        block-size 0.75s, 
+        content-visibility 0.75s;
+    transition-behavior: allow-discrete;
+    overflow: hidden;
+}
+
+details[open]::details-content {
+    block-size: auto;
 }
 
 .highlighted {
