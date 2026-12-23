@@ -1,12 +1,15 @@
 ul.navbar {
     position: sticky;
     top: 0;
-    width: 100%;
+    width: 100.8%;
     list-style-type: none;
-    margin: 0;
+    margin-top: 0;
+    margin-bottom: 0;
+    margin-left: -8px;
     padding: 0;
     overflow: hidden;
     background-color: #333333;
+    z-index: 100;
 }
 
 ul li.navbar {
@@ -27,7 +30,53 @@ ul li a.navbar:hover {
 }
 
 body {
-    margin: 0;
+    margin-top: 0;
+    margin-bottom: 0;
+    background-color: #524e4b;
+    color: white;
+}
+
+h1.pagetitle {
+    font-size: 4em;
+    text-align: center;
+    font-weight: bold;
+    background-color: rgb(111, 214, 214);
+    color: rgb(211, 145, 45);
+    text-shadow: 2px 0px rgb(5, 6, 32), 
+    -2px 0px rgb(5, 6, 32), 
+    0px 2px rgb(5, 6, 32),
+    0px -2px rgb(5, 6, 32),
+    -1px -1px rgb(5, 6, 32),
+    1px 1px rgb(5, 6, 32);
+    margin-top: 0;
+    margin-bottom: 0;
+    margin-left: -8px;
+    width: 87.6%;
+    padding: 125px;
+    outline: solid black;
+}
+
+h1 {
+    Color: rgb(255, 255, 255);
+    font-size: 2em;
+}
+
+hr {
+    width: 95%;
+    color: rgb(105, 94, 94);
+    background-color: rgb(105, 94, 94);
+    border-color: rgb(105, 94, 94);
+    border-width: 5;
+}
+
+.highlighted {
+    text-decoration: underline;
+    color: cyan;
+}
+
+.highlighted:visited {
+    text-decoration: underline;
+    color: cyan;
 }
 
 .supsoc {
@@ -36,10 +85,67 @@ body {
 
 footer {
     position: relative;
-    margin: 0;
+    margin-top: 0;
+    margin-bottom: 0;
+    margin-left: -8px;
+    width: 100.8%;
     padding-top: 1px;
     padding-bottom: 1px;
-    width: 100%;
     background-color: #1f1f1f;
     color: white;
+}
+
+/* Services Page */
+.opencomm {
+    color: rgb(62, 221, 62);
+}
+
+.waitlist {
+    color: rgb(221, 152, 62);
+}
+
+.closed {
+    color: rgb(221, 62, 62);
+}
+
+.heading {
+    border: solid;
+    border-width: 1px;
+    border-color: rgb(182, 175, 175);
+    background-color: rgb(139, 133, 133);
+    display: block;
+    width: 60%;
+}
+
+p.heading {
+    margin-left: 20px;
+    border: none;
+}
+
+h3.heading {
+    margin-left: 20px;
+    font-size: 1.3em;
+    border: none;
+}
+
+summary.heading {
+    font-size: 1.5em;
+    display: block;
+    background-color: rgb(139, 133, 133);
+    border: none;
+    margin-left: 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    width: 96.5%
+}
+
+summary.heading:hover {
+    font-size: 1.5em;
+    display: block;
+    background-color: rgb(168, 161, 161);
+}
+
+audio.heading {
+    margin-left: 20px;
+    border: none;
 }
