@@ -5,7 +5,7 @@
 ul.navbar {
     position: sticky;
     top: 0;
-    width: 100.8%;
+    width: 100.87%;
     list-style-type: none;
     margin-top: 0;
     margin-bottom: 0;
@@ -90,6 +90,21 @@ footer {
     padding-bottom: 1px;
     background-color: #1f1f1f;
     color: white;
+}
+/* Home Page */
+.homepagetitle {
+    text-align: center;
+    background-color: rgb(108, 193, 192);
+    color: rgb(211, 145, 45);
+    margin-top: 0;
+    margin-bottom: 0;
+    margin-left: -8px;
+    width: 87.6%;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 125px;
+    padding-right: 125px;
+    outline: solid black;
 }
 
 /* Services Page */
